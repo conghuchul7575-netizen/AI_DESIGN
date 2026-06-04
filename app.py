@@ -16,7 +16,7 @@ div.stButton > button {
 </style>
 """, unsafe_allow_html=True)
 
-st.image("images/logo.png", width=200)
+st.image("logo.png", width=200)
 
 topic = st.text_input("주제")
 
@@ -26,16 +26,16 @@ if "style" not in st.session_state:
     st.session_state.style = None
 
 styles = [
-    ("H-01 철학 다큐", "images/철학.jpg"),
-    ("H-02 전쟁 다큐", "images/전쟁.jpg"),
-    ("H-03 고대 역사", "images/고대.jpg"),
-    ("H-04 인간 심리", "images/인간.jpg"),
-    ("H-05 명상 다큐", "images/명상.jpg"),
-    ("H-06 왕의 연설", "images/왕의.jpg"),
-    ("H-07 다크 인문학", "images/다크.jpg"),
-    ("H-08 영웅 서사", "images/영웅.jpg"),
-    ("H-09 법률", "images/법률.jpg"),
-    ("H-10 금융 블루톤", "images/금융.jpg"),
+    ("H-01 철학 다큐", "철학.jpg"),
+    ("H-02 전쟁 다큐", "전쟁.jpg"),
+    ("H-03 고대 역사", "고대.jpg"),
+    ("H-04 인간 심리", "인간.jpg"),
+    ("H-05 명상 다큐", "명상.jpg"),
+    ("H-06 왕의 연설", "왕의.jpg"),
+    ("H-07 다크 인문학", "다크.jpg"),
+    ("H-08 영웅 서사", "영웅.jpg"),
+    ("H-09 법률", "법률.jpg"),
+    ("H-10 금융 블루톤", "금융.jpg"),
 ]
 
 cols = st.columns(5)
